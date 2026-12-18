@@ -1,0 +1,16 @@
+// Added after the first 64 checks. A has already populated the result list.
+tests.push(['completed A then edit B',async s=>{
+  await s.start(A)
+  await s.done(0,'Можайск')
+  s.state('Можайск')
+  await s.edit(B)
+  s.calls([A])
+  s.state(null,null,true)
+  await s.tick(249)
+  s.calls([A])
+  s.state(null,null,true)
+  await s.tick(1)
+  s.calls([A,B])
+  await s.done(1,'Москва')
+  s.state('Москва')
+}])

@@ -1,0 +1,158 @@
+{
+ "version": "noReset",
+ "react": "19.2.4",
+ "chromium": "149.0.7827.55",
+ "sha256": "94abd51ced031e202c848cea014094dd1941302a40bc52615b7fb5ffced23b6c",
+ "counts": [
+  0,
+  0,
+  0
+ ],
+ "errors": [],
+ "runs": [
+  [
+   {
+    "name": "completed A then edit B",
+    "ok": false,
+    "why": "got [[\"Можайск\"],null,true] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "resolve",
+      0,
+      "Можайск"
+     ],
+     [
+      250,
+      "state",
+      [
+       "Можайск"
+      ],
+      null,
+      false
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      250,
+      "state",
+      [
+       "Можайск"
+      ],
+      null,
+      true
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "name": "completed A then edit B",
+    "ok": false,
+    "why": "got [[\"Можайск\"],null,true] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "resolve",
+      0,
+      "Можайск"
+     ],
+     [
+      250,
+      "state",
+      [
+       "Можайск"
+      ],
+      null,
+      false
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      250,
+      "state",
+      [
+       "Можайск"
+      ],
+      null,
+      true
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "name": "completed A then edit B",
+    "ok": false,
+    "why": "got [[\"Можайск\"],null,true] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "resolve",
+      0,
+      "Можайск"
+     ],
+     [
+      250,
+      "state",
+      [
+       "Можайск"
+      ],
+      null,
+      false
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      250,
+      "state",
+      [
+       "Можайск"
+      ],
+      null,
+      true
+     ]
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,8060 @@
+{
+ "version": "base",
+ "react": "19.2.4",
+ "chromium": "149.0.7827.55",
+ "sha256": "cca1a6aec4e873a0d07e9085e456ff185270c5eb8a3afe9c08ed8df3a2d03b3c",
+ "counts": [
+  0,
+  0,
+  0
+ ],
+ "errors": [],
+ "runs": [
+  [
+   {
+    "name": "order=012,failMask=0",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=012,failMask=1",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=012,failMask=2",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=012,failMask=3",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=012,failMask=4",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=012,failMask=5",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=012,failMask=6",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=012,failMask=7",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=021,failMask=0",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=021,failMask=1",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=021,failMask=2",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=021,failMask=3",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=021,failMask=4",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=021,failMask=5",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=021,failMask=6",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=021,failMask=7",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=102,failMask=0",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=102,failMask=1",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=102,failMask=2",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=102,failMask=3",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=102,failMask=4",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=102,failMask=5",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=102,failMask=6",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=102,failMask=7",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=120,failMask=0",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=120,failMask=1",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=120,failMask=2",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=120,failMask=3",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=120,failMask=4",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=120,failMask=5",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=120,failMask=6",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=120,failMask=7",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=201,failMask=0",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[\"result 2\"],null,false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      2,
+      "result 2"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      null,
+      false
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=201,failMask=1",
+    "ok": false,
+    "why": "got [[\"result 2\"],\"error 0\",false] expected [[\"result 2\"],null,false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      2,
+      "result 2"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      null,
+      false
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=201,failMask=2",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[\"result 2\"],null,false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      2,
+      "result 2"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      null,
+      false
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=201,failMask=3",
+    "ok": false,
+    "why": "got [[\"result 2\"],\"error 0\",false] expected [[\"result 2\"],null,false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      2,
+      "result 2"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      null,
+      false
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=201,failMask=4",
+    "ok": false,
+    "why": "got [[\"result 0\"],\"error 2\",false] expected [[],\"error 2\",false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      2,
+      "error 2"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 2",
+      false
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      "error 2",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=201,failMask=5",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],\"error 2\",false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      2,
+      "error 2"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 2",
+      false
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=201,failMask=6",
+    "ok": false,
+    "why": "got [[\"result 0\"],\"error 2\",false] expected [[],\"error 2\",false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      2,
+      "error 2"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 2",
+      false
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      "error 2",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=201,failMask=7",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],\"error 2\",false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      2,
+      "error 2"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 2",
+      false
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=210,failMask=0",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[\"result 2\"],null,false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      2,
+      "result 2"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      null,
+      false
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=210,failMask=1",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[\"result 2\"],null,false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      2,
+      "result 2"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      null,
+      false
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=210,failMask=2",
+    "ok": false,
+    "why": "got [[\"result 2\"],\"error 1\",false] expected [[\"result 2\"],null,false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      2,
+      "result 2"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      null,
+      false
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=210,failMask=3",
+    "ok": false,
+    "why": "got [[\"result 2\"],\"error 1\",false] expected [[\"result 2\"],null,false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      2,
+      "result 2"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      null,
+      false
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=210,failMask=4",
+    "ok": false,
+    "why": "got [[\"result 1\"],\"error 2\",false] expected [[],\"error 2\",false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      2,
+      "error 2"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 2",
+      false
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      "error 2",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=210,failMask=5",
+    "ok": false,
+    "why": "got [[\"result 1\"],\"error 2\",false] expected [[],\"error 2\",false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      2,
+      "error 2"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 2",
+      false
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      "error 2",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=210,failMask=6",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],\"error 2\",false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      2,
+      "error 2"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 2",
+      false
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=210,failMask=7",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],\"error 2\",false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      2,
+      "error 2"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 2",
+      false
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "name": "order=012,failMask=0",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=012,failMask=1",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=012,failMask=2",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=012,failMask=3",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=012,failMask=4",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=012,failMask=5",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=012,failMask=6",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=012,failMask=7",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=021,failMask=0",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=021,failMask=1",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=021,failMask=2",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=021,failMask=3",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=021,failMask=4",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=021,failMask=5",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=021,failMask=6",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=021,failMask=7",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=102,failMask=0",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=102,failMask=1",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=102,failMask=2",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=102,failMask=3",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=102,failMask=4",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=102,failMask=5",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=102,failMask=6",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=102,failMask=7",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=120,failMask=0",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=120,failMask=1",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=120,failMask=2",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=120,failMask=3",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=120,failMask=4",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=120,failMask=5",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=120,failMask=6",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=120,failMask=7",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=201,failMask=0",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[\"result 2\"],null,false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      2,
+      "result 2"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      null,
+      false
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=201,failMask=1",
+    "ok": false,
+    "why": "got [[\"result 2\"],\"error 0\",false] expected [[\"result 2\"],null,false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      2,
+      "result 2"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      null,
+      false
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=201,failMask=2",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[\"result 2\"],null,false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      2,
+      "result 2"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      null,
+      false
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=201,failMask=3",
+    "ok": false,
+    "why": "got [[\"result 2\"],\"error 0\",false] expected [[\"result 2\"],null,false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      2,
+      "result 2"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      null,
+      false
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=201,failMask=4",
+    "ok": false,
+    "why": "got [[\"result 0\"],\"error 2\",false] expected [[],\"error 2\",false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      2,
+      "error 2"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 2",
+      false
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      "error 2",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=201,failMask=5",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],\"error 2\",false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      2,
+      "error 2"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 2",
+      false
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=201,failMask=6",
+    "ok": false,
+    "why": "got [[\"result 0\"],\"error 2\",false] expected [[],\"error 2\",false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      2,
+      "error 2"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 2",
+      false
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      "error 2",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=201,failMask=7",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],\"error 2\",false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      2,
+      "error 2"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 2",
+      false
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=210,failMask=0",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[\"result 2\"],null,false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      2,
+      "result 2"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      null,
+      false
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=210,failMask=1",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[\"result 2\"],null,false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      2,
+      "result 2"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      null,
+      false
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=210,failMask=2",
+    "ok": false,
+    "why": "got [[\"result 2\"],\"error 1\",false] expected [[\"result 2\"],null,false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      2,
+      "result 2"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      null,
+      false
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=210,failMask=3",
+    "ok": false,
+    "why": "got [[\"result 2\"],\"error 1\",false] expected [[\"result 2\"],null,false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      2,
+      "result 2"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      null,
+      false
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=210,failMask=4",
+    "ok": false,
+    "why": "got [[\"result 1\"],\"error 2\",false] expected [[],\"error 2\",false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      2,
+      "error 2"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 2",
+      false
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      "error 2",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=210,failMask=5",
+    "ok": false,
+    "why": "got [[\"result 1\"],\"error 2\",false] expected [[],\"error 2\",false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      2,
+      "error 2"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 2",
+      false
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      "error 2",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=210,failMask=6",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],\"error 2\",false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      2,
+      "error 2"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 2",
+      false
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=210,failMask=7",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],\"error 2\",false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      2,
+      "error 2"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 2",
+      false
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "name": "order=012,failMask=0",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=012,failMask=1",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=012,failMask=2",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=012,failMask=3",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=012,failMask=4",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=012,failMask=5",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=012,failMask=6",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=012,failMask=7",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=021,failMask=0",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=021,failMask=1",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=021,failMask=2",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=021,failMask=3",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=021,failMask=4",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=021,failMask=5",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=021,failMask=6",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=021,failMask=7",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=102,failMask=0",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=102,failMask=1",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=102,failMask=2",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=102,failMask=3",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=102,failMask=4",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=102,failMask=5",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=102,failMask=6",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=102,failMask=7",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=120,failMask=0",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=120,failMask=1",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=120,failMask=2",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=120,failMask=3",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=120,failMask=4",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=120,failMask=5",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=120,failMask=6",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=120,failMask=7",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=201,failMask=0",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[\"result 2\"],null,false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      2,
+      "result 2"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      null,
+      false
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=201,failMask=1",
+    "ok": false,
+    "why": "got [[\"result 2\"],\"error 0\",false] expected [[\"result 2\"],null,false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      2,
+      "result 2"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      null,
+      false
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=201,failMask=2",
+    "ok": false,
+    "why": "got [[\"result 0\"],null,false] expected [[\"result 2\"],null,false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      2,
+      "result 2"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      null,
+      false
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=201,failMask=3",
+    "ok": false,
+    "why": "got [[\"result 2\"],\"error 0\",false] expected [[\"result 2\"],null,false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      2,
+      "result 2"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      null,
+      false
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=201,failMask=4",
+    "ok": false,
+    "why": "got [[\"result 0\"],\"error 2\",false] expected [[],\"error 2\",false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      2,
+      "error 2"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 2",
+      false
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      "error 2",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=201,failMask=5",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],\"error 2\",false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      2,
+      "error 2"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 2",
+      false
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=201,failMask=6",
+    "ok": false,
+    "why": "got [[\"result 0\"],\"error 2\",false] expected [[],\"error 2\",false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      2,
+      "error 2"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 2",
+      false
+     ],
+     [
+      750,
+      "resolve",
+      0,
+      "result 0"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 0"
+      ],
+      "error 2",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=201,failMask=7",
+    "ok": false,
+    "why": "got [[],\"error 0\",false] expected [[],\"error 2\",false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      2,
+      "error 2"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 2",
+      false
+     ],
+     [
+      750,
+      "reject",
+      0,
+      "error 0"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 0",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=210,failMask=0",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[\"result 2\"],null,false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      2,
+      "result 2"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      null,
+      false
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=210,failMask=1",
+    "ok": false,
+    "why": "got [[\"result 1\"],null,false] expected [[\"result 2\"],null,false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      2,
+      "result 2"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      null,
+      false
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=210,failMask=2",
+    "ok": false,
+    "why": "got [[\"result 2\"],\"error 1\",false] expected [[\"result 2\"],null,false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      2,
+      "result 2"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      null,
+      false
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=210,failMask=3",
+    "ok": false,
+    "why": "got [[\"result 2\"],\"error 1\",false] expected [[\"result 2\"],null,false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "resolve",
+      2,
+      "result 2"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      null,
+      false
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 2"
+      ],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=210,failMask=4",
+    "ok": false,
+    "why": "got [[\"result 1\"],\"error 2\",false] expected [[],\"error 2\",false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      2,
+      "error 2"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 2",
+      false
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      "error 2",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=210,failMask=5",
+    "ok": false,
+    "why": "got [[\"result 1\"],\"error 2\",false] expected [[],\"error 2\",false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      2,
+      "error 2"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 2",
+      false
+     ],
+     [
+      750,
+      "resolve",
+      1,
+      "result 1"
+     ],
+     [
+      750,
+      "state",
+      [
+       "result 1"
+      ],
+      "error 2",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=210,failMask=6",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],\"error 2\",false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      2,
+      "error 2"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 2",
+      false
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   },
+   {
+    "name": "order=210,failMask=7",
+    "ok": false,
+    "why": "got [[],\"error 1\",false] expected [[],\"error 2\",false]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      500,
+      "request",
+      "москва"
+     ],
+     [
+      500,
+      "edit",
+      "мо"
+     ],
+     [
+      750,
+      "request",
+      "мо"
+     ],
+     [
+      750,
+      "reject",
+      2,
+      "error 2"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 2",
+      false
+     ],
+     [
+      750,
+      "reject",
+      1,
+      "error 1"
+     ],
+     [
+      750,
+      "state",
+      [],
+      "error 1",
+      false
+     ]
+    ]
+   }
+  ]
+ ]
+}

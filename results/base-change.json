@@ -1,0 +1,158 @@
+{
+ "version": "base",
+ "react": "19.2.4",
+ "chromium": "149.0.7827.55",
+ "sha256": "cca1a6aec4e873a0d07e9085e456ff185270c5eb8a3afe9c08ed8df3a2d03b3c",
+ "counts": [
+  0,
+  0,
+  0
+ ],
+ "errors": [],
+ "runs": [
+  [
+   {
+    "name": "completed A then edit B",
+    "ok": false,
+    "why": "got [[\"Можайск\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "resolve",
+      0,
+      "Можайск"
+     ],
+     [
+      250,
+      "state",
+      [
+       "Можайск"
+      ],
+      null,
+      false
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      250,
+      "state",
+      [
+       "Можайск"
+      ],
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "name": "completed A then edit B",
+    "ok": false,
+    "why": "got [[\"Можайск\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "resolve",
+      0,
+      "Можайск"
+     ],
+     [
+      250,
+      "state",
+      [
+       "Можайск"
+      ],
+      null,
+      false
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      250,
+      "state",
+      [
+       "Можайск"
+      ],
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "name": "completed A then edit B",
+    "ok": false,
+    "why": "got [[\"Можайск\"],null,false] expected [[],null,true]",
+    "trace": [
+     [
+      0,
+      "edit",
+      "мо"
+     ],
+     [
+      250,
+      "request",
+      "мо"
+     ],
+     [
+      250,
+      "resolve",
+      0,
+      "Можайск"
+     ],
+     [
+      250,
+      "state",
+      [
+       "Можайск"
+      ],
+      null,
+      false
+     ],
+     [
+      250,
+      "edit",
+      "москва"
+     ],
+     [
+      250,
+      "state",
+      [
+       "Можайск"
+      ],
+      null,
+      false
+     ]
+    ]
+   }
+  ]
+ ]
+}

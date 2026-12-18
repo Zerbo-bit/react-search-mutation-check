@@ -1,0 +1,1 @@
+{"name":"react-search-races","private":true,"scripts":{"test":"node run.cjs"},"dependencies":{"react":"19.2.4","react-dom":"19.2.4","esbuild":"0.27.7","playwright":"1.61.1"}}
